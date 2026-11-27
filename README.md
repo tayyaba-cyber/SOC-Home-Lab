@@ -1,3 +1,13 @@
+<div align="center">
+
+![Status](https://img.shields.io/badge/Status-In_Progress-F4B400?style=for-the-badge)
+![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white)
+![Kali](https://img.shields.io/badge/Kali_Linux_2026.2-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
+![Metasploitable2](https://img.shields.io/badge/Metasploitable2-B22222?style=for-the-badge)
+![Wazuh](https://img.shields.io/badge/Wazuh_4.14.7-0A9EDC?style=for-the-badge)
+
+</div>
+
 # SOC Home Lab — Attack Detection & Investigation Practice
 
 A fully isolated, self-built home lab for practicing SOC analyst skills: launching attacks, monitoring them with a real SIEM, and investigating alerts like an analyst would.
